@@ -25,7 +25,12 @@ h2, h3 {
 </style>
 """, unsafe_allow_html=True)
 
-matplotlib.rcParams["font.family"] = "Arial Unicode MS"
+matplotlib.rcParams["font.family"] = [
+    "Noto Sans CJK TC",
+    "Noto Sans CJK JP",
+    "Arial Unicode MS",
+    "sans-serif"
+]
 matplotlib.rcParams["axes.unicode_minus"] = False
 master = pd.read_excel("data/master_table.xlsx")
 col1, col2 = st.columns(2)
